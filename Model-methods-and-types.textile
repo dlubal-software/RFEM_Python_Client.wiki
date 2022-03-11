@@ -237,6 +237,7 @@ Methods (236):
    set_wind_simulation(ns0:wind_simulation value)
    set_wind_simulation_analysis_settings(ns0:wind_simulation_analysis_settings value)
    unite_nodes_and_supports(xs:double tolerance)
+
 Types (1390):
    ns0:action
    ns0:action_action_type
