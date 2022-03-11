@@ -1,3 +1,5 @@
+Usage: Model.clientModel.service.cancel_modification()
+
 Methods (236):
    begin_modification(xs:string modification_name)
    calculate_all(xs:boolean generateXmlSolverInput)
