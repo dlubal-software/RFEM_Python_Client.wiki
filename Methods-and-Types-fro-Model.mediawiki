@@ -1,5 +1,3 @@
-Model methods and types
-
 Methods (236):
    begin_modification(xs:string modification_name)
    calculate_all(xs:boolean generateXmlSolverInput)
