@@ -9,6 +9,7 @@ Methods (8):
    get_model_list()
    new_model(xs:string model_name, )
    open_model(xs:string model_path, )
+
 Types (19):
    ns0:application_information
    ns0:application_types
