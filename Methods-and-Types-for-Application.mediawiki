@@ -1,5 +1,3 @@
-Application methods and types
-
 Methods (8):
    close_application()
    close_model(xs:int index, xs:boolean save_changes, )
