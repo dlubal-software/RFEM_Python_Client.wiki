@@ -1,4 +1,3 @@
-=== Our Philosophy
 Dear contributors,
 
 we are thrilled you came across this page describing our view of the RFEM Python Client.
