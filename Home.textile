@@ -1,5 +1,4 @@
 Dear contributors,
-
 we are thrilled you came across this page describing our view of the RFEM Python Client.
 
 This work started at the end of 2020 with the intention to enable our users to use our products more freely. To enable to program you own solutions to current challanges. To create parametric and custom made scripts to unlock full potential of what we offer as company.
