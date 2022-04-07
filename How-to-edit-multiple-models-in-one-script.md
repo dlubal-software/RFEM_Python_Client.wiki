@@ -1,23 +1,45 @@
-If your project requires editing multiple models you can do it. The only think that prevents such use is session defined in `initModel.py`. The variable called `trans` allows us to create persistent connection. This is much faster but allows only one model to be edited. With `cModel = Client(new)` instead of `cModel = Client(new, transport=trans)` the connection is established every time the request is send. With this one adjustment the following can be executed. NOTE: Check Server port range in Program Options & Settings if working with more than 8 models (8081 is port reserved by application, 82-89 by models).
-  
+NOTE: currently in [PullRequest #120](https://github.com/Dlubal-Software/RFEM_Python_Client/pull/120)
 
-    Model(True, 'TestModel5')
-    Material(1, 'S235')
+If your project requires editing multiple models you can do it. There are 3 options to choose from:
 
-    Model(True, 'TestModel6')
-    Material(1, 'S275')
+1. Default option is the same as it was from beginning. Initialize Model() once and you don't have to care about it at all during execution. That corresponds to the original idea of the Client.
+2. If you want to do tens or hundreds of operations to one model and then switch to another, you can do it easily by calling Model() before switching it. This is executed in one session i.e. as fast as possible.
+3. Create instance of a Model() and use this as method parameter to apply changes to correct model. This comes handy when making small amount of changes between a lot of stwitching.
 
-    Model(True, 'TestModel7')
-    Material(1, 'S275')
+**Examples**
 
-    Model(False, 'TestModel5')
-    Material(2, 'S450')
+Ad 1.
 
-    Model(False, 'TestModel6')
-    Material(2, 'S450')
+```
+Model(True, "TestModel") <-- create new model
+Material(1,'S235') <-- assign material to TestModel
+Material(2,'S235') <-- assign material to TestModel
+```
+Ad 2.
+```
+model1 = Model(True, 'TestModel1') <-- create new model
+Material(1,'S235') <-- assign material to TestModel1
+Material(2,'S235') <-- assign material to TestModel1
 
-    Model(False, 'TestModel7')
-    Material(2, 'S450')
+model2 = Model(True, 'TestModel2') <-- create new model
+Material(3,'S275') <-- assign material to TestModel2
 
-    Model(False, 'TestModel5')
-    Material(3, 'S355')`
+Model(False, 'TestModel1') <-- switch
+Material(4,'S235') <-- assign material to TestModel1
+
+Model(False, 'TestModel2') <-- switch
+Material(5,'S275') <-- assign material to TestModel2
+```
+Ad 3.
+```
+model1 = Model(True, 'TestModel1') <-- create new model
+Material(1,'S235', model = model1) <-- assign to TestModel1
+Material(2,'S235', model = model1) <-- assign to TestModel1
+
+model2 = Model(True, 'TestModel2') <-- create new model
+Material(3,'S275', model = model2) <-- assign to TestModel2
+
+Material(4,'S235', model = model1) <-- assign to TestModel1
+
+Material(5,'S275', model = model2) <-- assign to TestModel2
+```
