@@ -3,7 +3,7 @@ NOTE: currently in [PullRequest #120](https://github.com/Dlubal-Software/RFEM_Py
 If your project requires editing multiple models you can do it. There are 3 options to choose from:
 
 1. Default option is the same as it was from beginning. Initialize Model() once and you don't have to care about it at all during execution. That corresponds to the original idea of the Client.
-2. If you want to do tens or hundreds of operations to one model and then switch to another, you can do it easily by calling Model() before switching it. This is executed in one session i.e. as fast as possible.
+2. If you want to do tens or hundreds of operations in one model and then switch to another, you can do it easily by calling Model() before switching it. This is executed in one session i.e. as fast as possible.
 3. Create instance of a Model() and use this as method parameter to apply changes to correct model. This comes handy when making small amount of changes between a lot of stwitching.
 
 **Examples**
