@@ -1,4 +1,5 @@
-To obtain this list just execute print(client).
+To obtain this list just execute print(client). 
+
 Usage: client.service.get_active_model()
 
 Methods (13):
