@@ -1,4 +1,4 @@
-Altought RFEM Python Client is nice and shiny without results it doesn't bring much value. This soon changes. 
+Although RFEM Python Client is nice and shiny without results it doesn't bring much value. This soon changes. 
 
 ### HTML result report ###
 Right now there is option to get all of the results in concise HTML format via function **ExportResultTablesToHtml()** in Reports-html.py. This comes handy when overall report with tens or even hundreds of tables is needed. See example [here](https://user-images.githubusercontent.com/37547309/184657585-48d7b48e-86e9-434f-9ee3-147cd2dc02a2.png).
