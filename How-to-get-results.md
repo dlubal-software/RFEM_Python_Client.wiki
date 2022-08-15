@@ -1,7 +1,7 @@
 Altought RFEM Python Client is nice and shiny without results it doesn't bring much value. This soon changes. 
 
 ### HTML result report ###
-Right now there is option to get all of the results in concise HTML format via function **ExportResultTablesToHtml()** in Reports-html.py. This comes handy when overall report with tens or even hundreds of tables is needed. See [example](https://user-images.githubusercontent.com/37547309/184657585-48d7b48e-86e9-434f-9ee3-147cd2dc02a2.png) below.
+Right now there is option to get all of the results in concise HTML format via function **ExportResultTablesToHtml()** in Reports-html.py. This comes handy when overall report with tens or even hundreds of tables is needed. See example [here](https://user-images.githubusercontent.com/37547309/184657585-48d7b48e-86e9-434f-9ee3-147cd2dc02a2.png).
 
 ### Result tables ###
 But when the task is to optimize the structure or to get that one specific result, getter for that one specific table comes long way. For this we are bringing 258 functions to retrieve table for any combination of loading type, loading no., and object no very soon. Summary tables are also available. With this we will also prepare functions to get list of available parameters, maximum, minimum, and average. For more details follow branch [OndrejMichal-result_tables_US_3941](https://github.com/Dlubal-Software/RFEM_Python_Client/tree/OndrejMichal-result_tables_US_3941).
@@ -270,6 +270,3 @@ TimeHistoryAnalysisSurfacesPrincipalTotalStrains()
 HasAnyResults()
 HasResults()
 ```
-
-HTML result report example
-![image](https://user-images.githubusercontent.com/37547309/184657585-48d7b48e-86e9-434f-9ee3-147cd2dc02a2.png)
