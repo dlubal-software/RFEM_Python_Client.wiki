@@ -4,7 +4,7 @@ Although RFEM Python Client is nice and shiny, without results it doesn't bring 
 Right now there is option to get all of the results in concise HTML format via function **ExportResultTablesToHtml()** in Reports-html.py. This comes handy when overall report with tens or even hundreds of tables is needed. See example [here](https://user-images.githubusercontent.com/37547309/184657585-48d7b48e-86e9-434f-9ee3-147cd2dc02a2.png).
 
 ### Result tables ###
-But when the task is to optimize the structure or to get that one specific result, single table comes long way. For this we are bringing 258 functions to retrieve table for any combination of loading type, loading number, and object number very soon (summary tables included). With this we will also prepare functions to get list of available parameters, maximums, minimums, and averages. For more details follow [this](https://github.com/Dlubal-Software/RFEM_Python_Client/tree/OndrejMichal-result_tables_US_3941) branch.
+But when the task is to optimize the structure or to get that one specific result, single table comes long way. For this we are bringing 258 functions to retrieve table for any combination of loading type, loading number, and object number (summary tables included). With this we will also prepare functions to get list of available parameters, maximums, minimums, and averages. For more details follow [this](https://github.com/Dlubal-Software/RFEM_Python_Client/tree/OndrejMichal-result_tables_US_3941) branch.
 
 ### Missing functions ###
 If there is a specific function you are missing, please use [Discussions](https://github.com/Dlubal-Software/RFEM_Python_Client/discussions) or [Issues](https://github.com/Dlubal-Software/RFEM_Python_Client/issues) section to report it.
