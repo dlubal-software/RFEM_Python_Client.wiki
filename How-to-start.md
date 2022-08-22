@@ -23,5 +23,5 @@ Now follows all objects and types you want to set in RFEM. If you want to use th
 Material(1, 'S235')
 Line.Arc(1, [10,0,0], 3, comment='my first arc')
 ```
-### Commands ###
-We have whole GitHub documentation [page](https://dlubal-software.github.io/RFEM_Python_Client/), where you can find all of our Python classes and methods together with description. These are here to make it easy and organized. However if you consider yourself experienced enough to work directly with Web Service functions or just looking for that specific one, then you'll appreciate our two wiki pages summarizing all accesible [application](https://github.com/Dlubal-Software/RFEM_Python_Client/wiki/WS-Application-Methods-and-Types) and [model](https://github.com/Dlubal-Software/RFEM_Python_Client/wiki/WS-Model-Methods-and-Types) functions.
+### WS functions ###
+We have whole GitHub documentation [page](https://dlubal-software.github.io/RFEM_Python_Client/), where you can find all of our Python classes and methods together with description. These are here to make it easy and organized. However if you consider yourself experienced enough to work directly with Web Service functions or just looking for that specific one, then you'll appreciate our two Wiki pages summarizing all accesible [application](https://github.com/Dlubal-Software/RFEM_Python_Client/wiki/WS-Application-Methods-and-Types) and [model](https://github.com/Dlubal-Software/RFEM_Python_Client/wiki/WS-Model-Methods-and-Types) functions.
