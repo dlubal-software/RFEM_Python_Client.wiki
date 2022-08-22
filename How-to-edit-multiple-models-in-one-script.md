@@ -1,5 +1,3 @@
-NOTE: currently in [PullRequest #120](https://github.com/Dlubal-Software/RFEM_Python_Client/pull/120)
-
 If your project requires editing multiple models you can do it. There are 3 options to choose from:
 
 1. Default option is the same as it was from beginning. Initialize Model() once and you don't have to care about it at all during execution. That corresponds to the original idea of the Client.
