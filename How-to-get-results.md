@@ -9,7 +9,7 @@ But when the task is to optimize the structure or to get that one specific resul
 ### Missing functions ###
 If there is a specific function you are missing, please use [Discussions](https://github.com/Dlubal-Software/RFEM_Python_Client/discussions) or [Issues](https://github.com/Dlubal-Software/RFEM_Python_Client/issues) section to report it. Will be more than happy to discuss it.
 
-### Soon available result table functions ###
+### Result table functions ###
 ```
 BuildingStoriesForcesInSpandrels()
 BuildingStoriesForcesInShearWalls()
