@@ -6,6 +6,12 @@ Right now there is option to get all of the results in concise HTML format via f
 ### Result tables ###
 But when the task is to optimize the structure or to get that one specific result, single table comes long way. For this we are bringing 258 functions to retrieve table for any combination of loading type, loading number, and object number. Summary tables are included. With this we will also prepare functions to get list of available parameters, maximums, and minimums. For more details look at the implementation at [Results/resultTables.py](https://github.com/Dlubal-Software/RFEM_Python_Client/blob/main/RFEM/Results/resultTables.py).
 
+The functions are gathered under class ResultTables in RFEM/Results/resulTables.py. Each function represents one type of result table. Tables are obtained for a given loading type, loading number and object number in following format:
+
+`ResultTables.LinesSupportForces(CaseObjectType.E_OBJECT_TYPE_LOAD_COMBINATION, 1, 2)`
+
+Every result table is a list of dictionaries where one item (dict) represents one line of the table. Be sure to use try/except notation when processing results. The tables have the same format as in RFEM, so a string can be encountered where a number should be.
+
 ### Missing functions ###
 If there is a specific function you are missing, please use [Discussions](https://github.com/Dlubal-Software/RFEM_Python_Client/discussions) or [Issues](https://github.com/Dlubal-Software/RFEM_Python_Client/issues) section to report it. Will be more than happy to discuss it.
 
