@@ -4,3 +4,4 @@ To make it easy here are some usefull tips:
 
 * Be sure to use RFEM6 license with unrestricted WebServices only. At the moment only Enterprise meets the requirements.
 * Be sure to check if ports on the server side (with RFEM) are not blocked for example in the antivirus. By default port numbers are 8081-8090.
+* Checks for open ports are included in the initialization routine.
