@@ -9,6 +9,9 @@ This speeds up the proces 3 times. You can find the implementation in [RFEM\init
 ## Asynchronous execution ##
 You may be familiar with the concept of asynchronous execution and well known libraries [asyncio](https://pypi.org/project/asyncio/) and [aiohttp](https://pypi.org/project/aiohttp/). Those should enable to create async loop and send the requests to server as quickly as possible. All in one connection, using one thread, just awaiting the callbacks. Which is exactly the thing that slows the execution. Don't get us wrong, we tried to implement it, but neither asyncio or async-suds (SUDS based on asyncio) wants to work here. To add to the trouble, we think that it is not much usefull feature. Large number of the executions are order dependent anyway. RFEM can't create line if there is one point missing. So if the order is the same but client doesn't have to wait for individual responces, it could be utilized. Anyway, if you know how to speedup the process, any contributions are welcomed.
 
+## SUDS performance ##
+SUDS documentation specificaly states that the caching applies to URL but does not apply to service method invocation as this would not make sense. More on this topis [here](https://suds-py3.readthedocs.io/en/latest/#performance).
+
 (*) The application is locked to avoid ambiguity during connection.
 
 (**) Author: Jason Michalski, email: armooo@armooo.net
