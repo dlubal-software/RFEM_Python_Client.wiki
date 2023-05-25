@@ -15,4 +15,6 @@ new = client.service.get_active_model()+'wsdl'
 model = Client(new)
 # printout all model functions and types
 print(model)
+# printout all available variables of object node
+print(client.factory.create('ns0:node'))
 ```
