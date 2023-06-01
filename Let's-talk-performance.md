@@ -12,6 +12,10 @@ You may be familiar with the concept of asynchronous execution and well known li
 ## SUDS performance ##
 SUDS documentation specificaly states that the caching applies to URL but does not apply to service method invocation as this would not make sense. More on this topis [here](https://suds-py3.readthedocs.io/en/latest/#performance).
 
+## RFEM6Server, RFEM without GUI ##
+If your application doesn't require GUI then RFEM6Server could be the right choise increasing performance by +50%. For more info see [RFEM6Server wiki page](https://github.com/Dlubal-Software/RFEM_Python_Client/wiki/RFEM6Server-RFEM-without-GUI).
+
+
 (*) The application is locked to avoid ambiguity during connection.
 
 (**) Author: Jason Michalski, email: armooo@armooo.net
