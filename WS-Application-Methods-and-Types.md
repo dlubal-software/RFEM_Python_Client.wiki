@@ -18,6 +18,7 @@ get_model(xs:int index)
 get_model_list()
 get_project(xs:string project_path)
 get_saf_settings()
+get_session_id()
 get_settings_program_language()
 get_template(xs:string template_path)
 import_from(xs:string file_path)
@@ -78,6 +79,8 @@ ns0:get_project
 ns0:get_projectResponse
 ns0:get_saf_settings
 ns0:get_saf_settingsResponse
+ns0:get_session_id
+ns0:get_session_idResponse
 ns0:get_settings_program_language
 ns0:get_settings_program_languageResponse
 ns0:get_template
