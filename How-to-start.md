@@ -7,8 +7,8 @@ The client structure is designed to allow the simplest possible setting of objec
 First start with import of relevat modules.
 ```
 from RFEM.initModel import Model
-from RFEM.BasicObjects import Material
-from RFEM.BasicObjects import Line
+from RFEM.BasicObjects.material import Material
+from RFEM.BasicObjects.line import Line
 ```
 Add boilerplate code that protects users from accidentally invoking the script when they didn't intend to.
 ```
