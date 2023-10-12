@@ -10,7 +10,7 @@ To make it easy here are some usefull tips:
 When connecting to remote PC, IP address of that PC is needed. You can retrieve it simply by running `ipconfig -all` in cmd on tagret machine. There, under 'IPv4 Address' is your address. Format is 4 two-digit numbers divided by dot (XX.XX.YY.YY).
 
 ### How to find the port range
-You can find this in RFEM under Options - WebService (click at the option itself at the bottom of Options tab)
+You can find this in RFEM under Options - WebService (click at the option itself at the bottom of Options tab).
 ![image](https://github.com/Dlubal-Software/RFEM_Python_Client/assets/37547309/f7999c50-1eeb-4e47-ba38-89749feade08)
 
 
