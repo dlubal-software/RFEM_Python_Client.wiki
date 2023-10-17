@@ -2,9 +2,9 @@ Much of our development involved testing on localhost i.e. RFEM and the Client a
 
 To make it easy here are some usefull tips:
 
-* Be sure to use RFEM6 license with unrestricted WebServices only. At the moment only Enterprise meets the requirements.
-* Check if ports on the server side (with RFEM) are not blocked for example by antivirus. Default port numbers are 8081-8090.
-* Checks if you are using correct IP adress.
+* Be sure to use RFEM6 license with unrestricted WebServices only. At the moment only **Enterprise **meets the requirements.
+* Check if **ports **on the server side (with RFEM) **are not blocked** for example by antivirus. Default port numbers are 8081-8090.
+* Checks if you are using **correct IP adress**.
 
 ### How to find the correct IP adress
 When connecting to remote PC, IP address of that PC is needed. You can retrieve it simply by running `ipconfig -all` in cmd on tagret machine. There, under 'IPv4 Address' is your address. Format is 4 two-digit numbers divided by dot (XX.XX.YY.YY).
