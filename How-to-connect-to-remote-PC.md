@@ -2,7 +2,7 @@ Much of our development involved testing on localhost i.e. RFEM and the Client a
 
 To make it easy here are some usefull tips:
 
-* Be sure to use RFEM6 license with unrestricted WebServices only. At the moment only **Enterprise **meets the requirements.
+* Be sure to use RFEM6 license with unrestricted WebServices only. At the moment only **Enterprise** meets the requirements.
 * Check if **ports **on the server side (with RFEM) **are not blocked** for example by antivirus. Default port numbers are 8081-8090.
 * Checks if you are using **correct IP adress**.
 
