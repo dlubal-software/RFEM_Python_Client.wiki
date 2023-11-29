@@ -1,12 +1,12 @@
-To obtain this list just execute print(client). 
+To obtain this list just execute `print(client)`. RFEM version 6.04.0009. 
 
-Usage: client.service.get_active_model()
+Usage: `client.service.close_application()`
 
-Methods (29):
+Methods (31):
 ```
 close_application()
-close_model(xs:int index, xs:boolean save_changes)
-delete_project(xs:string project_path)
+close_model(xs:int index, xs:boolean save_changes, )
+delete_project(xs:string project_path, )
 get_active_model()
 get_conversion_tables()
 get_current_project()
@@ -14,28 +14,29 @@ get_detailed_logging()
 get_information()
 get_list_of_existing_projects()
 get_list_of_existing_templates()
-get_model(xs:int index)
+get_model(xs:int index, )
 get_model_list()
-get_project(xs:string project_path)
+get_model_list_with_indexes()
+get_project(xs:string project_path, )
 get_saf_settings()
 get_session_id()
 get_settings_program_language()
-get_template(xs:string template_path)
-import_from(xs:string file_path)
-new_model(xs:string model_name)
-new_model_as_copy(xs:string model_name, xs:string file_path)
-new_model_from_template(xs:string model_name, xs:string file_path)
-new_project(ns0:project_info project_info)
-new_template(ns0:project_info template_info)
-open_model(xs:string model_path)
-save_model(xs:int index)
-set_as_current_project(xs:string project_path)
-set_conversion_tables(ns0:ConversionTables value)
-set_detailed_logging(xs:boolean value)
-set_saf_settings(ns0:SafConfiguration value)
-set_settings_program_language(ns0:settings_program_language settings_program_language)
+get_template(xs:string template_path, )
+import_from(xs:string file_path, )
+new_model(xs:string model_name, )
+new_model_as_copy(xs:string model_name, xs:string file_path, )
+new_model_from_template(xs:string model_name, xs:string file_path, )
+new_project(ns0:project_info project_info, )
+new_template(ns0:project_info template_info, )
+open_model(xs:string model_path, )
+save_model(xs:int index, )
+set_as_current_project(xs:string project_path, )
+set_conversion_tables(ns0:ConversionTables value, )
+set_detailed_logging(xs:boolean value, )
+set_saf_settings(ns0:SafConfiguration value, )
+set_settings_program_language(ns0:settings_program_language settings_program_language, )
 ```
-Types(80)
+Types(86)
 ```
 ns0:ConversionTable
 ns0:ConversionTables
@@ -49,6 +50,7 @@ ns0:SectionConversionTablesManager_configs
 ns0:application_information
 ns0:application_types
 ns0:array_of_model_names
+ns0:array_of_model_names_and_indexes
 ns0:array_of_projects
 ns0:array_of_templates
 ns0:close_application
@@ -75,6 +77,8 @@ ns0:get_model
 ns0:get_modelResponse
 ns0:get_model_list
 ns0:get_model_listResponse
+ns0:get_model_list_with_indexes
+ns0:get_model_list_with_indexesResponse
 ns0:get_project
 ns0:get_projectResponse
 ns0:get_saf_settings
@@ -88,6 +92,7 @@ ns0:get_templateResponse
 ns0:import_from
 ns0:import_fromResponse
 ns0:import_from_output
+ns0:model_name_and_index
 ns0:new_model
 ns0:new_modelResponse
 ns0:new_model_as_copy
