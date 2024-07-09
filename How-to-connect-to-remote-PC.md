@@ -55,3 +55,5 @@ You can find your API Key below under online service identity.
 ![image](https://github.com/dlubal-software/RFEM_Python_Client/assets/61163577/756beb7f-245c-4487-80a2-34bce9080f06)
 
 If there is no section for online service identity, please contact with us.
+
+#### Happy Coding!
