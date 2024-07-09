@@ -33,7 +33,7 @@ To make it possible follow these steps:
 8. Open RFEM or RSTAB on Server manually and go to Options -> Settings and Options and enable SSL-protocol.
 ![options](https://github.com/dlubal-software/RFEM_Python_Client/assets/61163577/1a2a81e7-34b0-4b63-9359-49d38d02d704)
 
-Choose DlubalWebserviceServer certificate for SSl certificate and DlubalWebserviceServer.key for SSL provate key 
+Choose DlubalWebserviceServer certificate for SSl certificate and DlubalWebserviceServer.key for SSL private key 
 ![crt](https://github.com/dlubal-software/RFEM_Python_Client/assets/61163577/6706c0c7-e6b0-4d3e-9608-e48fdcccb0fb)
 ![key](https://github.com/dlubal-software/RFEM_Python_Client/assets/61163577/af33b174-b47b-40d2-a75a-5b45b0929d8f)
 
