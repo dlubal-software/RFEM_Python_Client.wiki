@@ -56,4 +56,4 @@ You can find your API Key below under online service identity.
 
 If there is no section for online service identity, please contact with us.
 
-#### Happy Coding!
+Happy Coding!
