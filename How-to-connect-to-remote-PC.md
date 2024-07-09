@@ -19,7 +19,7 @@ To make it possible follow these steps:
 * set a password
 
 6. Install the certificate on the server with the following commands
-* $password = ConvertTo-SecureString -String "YOURPASSWORD_step5c" -AsPlainText -Force
+* $password = ConvertTo-SecureString -String "YOURPASSWORD" -AsPlainText -Force
 * Import-PfxCertificate -FilePath "DlubalWebserviceCA.p12" -CertStoreLocation Cert:\LocalMachine\root -Password $password
 * Test-Certificate -Cert cert:\localmachine\root\047FC7924E143DC9ACAEDEFC3B73A0A7719BE3FC
 
