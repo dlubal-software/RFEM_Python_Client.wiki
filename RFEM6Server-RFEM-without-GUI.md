@@ -11,3 +11,5 @@ Also available are server versions of RSTAB and RSECTION.
 License can be found in RFEM ->  Help -> System Information.
 
 If the server failed to login to Dlubal account, check if all parameters are separated by space first. 
+
+Use `RFEM6Server.exe --DEV-help` when looking for arguments.
